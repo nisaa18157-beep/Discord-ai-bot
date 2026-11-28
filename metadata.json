@@ -1,0 +1,8 @@
+{
+  "name": "SquadLounge",
+  "description": "Mini AI character platform and four-bot Discord companion hub for Berrybaked, Vee, Astro, and Shelly with persistent memories, voice auto-follow, and Gemini 2.5 Flash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
